@@ -1,0 +1,81 @@
+export const STUDENT = {
+  name: "Priya Sharma",
+  meta: "B.Tech CSE · 3rd Year · Govt. Polytechnic Institute",
+  avatarInitials: "PS",
+  targetRole: "Frontend Developer",
+  readiness: 72,
+  skills: [
+    { name: "JavaScript", level: 85 },
+    { name: "React", level: 78 },
+    { name: "Communication", level: 80 },
+    { name: "CSS / Tailwind", level: 70 },
+    { name: "Git & GitHub", level: 65 },
+    { name: "SQL", level: 60 },
+    { name: "Data Structures", level: 55 },
+    { name: "Python", level: 45 },
+  ],
+  gaps: [
+    { name: "System Design", severity: "High Gap" },
+    { name: "Python", severity: "High Gap" },
+    { name: "TypeScript", severity: "Small Gap" },
+    { name: "Data Structures", severity: "Small Gap" },
+  ],
+  recommendedCareers: [
+    { role: "Frontend Developer", match: 78 },
+    { role: "Full-Stack Developer", match: 64 },
+  ],
+  gapTable: [
+    { skill: "JavaScript", student: 85, required: 90, status: "Small Gap" },
+    { skill: "React", student: 78, required: 90, status: "Small Gap" },
+    { skill: "Communication", student: 80, required: 70, status: "Match" },
+    { skill: "Git & GitHub", student: 65, required: 60, status: "Match" },
+    { skill: "CSS / Tailwind", student: 70, required: 80, status: "Small Gap" },
+    { skill: "SQL", student: 60, required: 75, status: "Small Gap" },
+    { skill: "TypeScript", student: 40, required: 65, status: "High Gap" },
+    { skill: "System Design", student: 35, required: 70, status: "High Gap" },
+  ],
+  compatibility: 78,
+  learningRecs: [
+    { title: "TypeScript for React Developers", provider: "Coursera", targets: "TypeScript", hours: "12 hrs" },
+    { title: "System Design Primer for Beginners", provider: "GeeksforGeeks", targets: "System Design", hours: "8 hrs" },
+    { title: "Advanced SQL for Web Apps", provider: "Udemy", targets: "SQL", hours: "6 hrs" },
+  ],
+  opportunities: [
+    {
+      id: "op1", role: "UI Engineer", company: "Cloudnine Systems", location: "Hyderabad",
+      type: "Internship", skills: ["React", "CSS / Tailwind", "Figma"], match: 88,
+      why: ["React", "CSS / Tailwind", "Communication"], gap: ["Figma"],
+    },
+    {
+      id: "op2", role: "Frontend Developer Intern", company: "Zynovate Technologies", location: "Bengaluru",
+      type: "Internship", skills: ["React", "JavaScript", "CSS / Tailwind", "Git & GitHub"], match: 84,
+      why: ["JavaScript", "React", "Git & GitHub"], gap: ["CSS / Tailwind (advanced)"],
+    },
+    {
+      id: "op3", role: "Full-Stack Developer", company: "Meridian Softworks", location: "Pune · Remote",
+      type: "Full-time", skills: ["React", "Node.js", "SQL", "TypeScript"], match: 66,
+      why: ["React", "SQL"], gap: ["TypeScript", "Node.js"],
+    },
+  ],
+  applications: [
+    { id: "a1", role: "UI Engineer", company: "Cloudnine Systems", date: "12 Aug 2026", stage: "Interview" },
+    { id: "a2", role: "Frontend Developer Intern", company: "Zynovate Technologies", date: "05 Aug 2026", stage: "Shortlisted" },
+    { id: "a3", role: "Full-Stack Developer", company: "Meridian Softworks", date: "18 Aug 2026", stage: "Applied" },
+    { id: "a4", role: "Data Analyst Intern", company: "Bright Path Analytics", date: "22 Jul 2026", stage: "Rejected" },
+  ],
+  certifications: [
+    "React — Meta (Coursera)",
+    "JavaScript Algorithms & Data Structures — freeCodeCamp",
+    "SQL for Data Science — IBM",
+  ],
+  projects: [
+    { name: "SkillBridge Clone", desc: "Student employability platform built with React and Firebase." },
+    { name: "Campus Event Manager", desc: "MERN-stack app for managing college events and RSVPs." },
+    { name: "Personal Portfolio Site", desc: "Responsive portfolio built with React and Tailwind CSS." },
+  ],
+  internships: ["Frontend Intern, Cloudnine Systems — Summer 2025"],
+  achievements: [
+    "Winner — Smart India Hackathon 2026 (College Round)",
+    "Top 10 — College Coding Club Hackathon",
+  ],
+};
